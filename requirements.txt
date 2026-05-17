@@ -1,0 +1,14 @@
+# MiMo Chat CLI — Dependencies
+# Install with: pip install -r requirements.txt
+
+# OpenAI-compatible API client (works with MiMo API)
+openai>=1.14.0
+
+# Beautiful terminal output, syntax highlighting, tables, spinners
+rich>=13.7.0
+
+# Load configuration from .env file
+python-dotenv>=1.0.0
+
+# Enhanced terminal input with history & autocomplete (optional but recommended)
+prompt_toolkit>=3.0.43
